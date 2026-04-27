@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Yuvraj Singh
 
-### 🚀 A Passionate Web Developer
+### 🚀 Passionate Full Stack Developer
 
 ---
 
